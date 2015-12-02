@@ -21,7 +21,7 @@ sudo apt-get install build-essential asciidoc binutils bzip2 gawk gettext git li
 
 <h3>Checkout intelliroot</h3>
 <p>As your system is only "prepared" by means of having pre-requisite software packages installed, the "buildroot" must be downloaded or "checked-out".</p>
-<blockquote>git https://github.com/AtlantsEmbedded/IntelliPi.git intelli_git
+<blockquote>git clone https://github.com/AtlantsEmbedded/IntelliPi.git intelli_git
 cd intelli_git/intelliroot</blockquote>
 
 <p>The buildroot is downloaded, but the default package and software configurations to be used by the build process need to be specified.</p>
