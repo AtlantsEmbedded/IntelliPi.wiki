@@ -21,13 +21,12 @@ sudo apt-get install build-essential asciidoc binutils bzip2 gawk gettext git li
 
 <h3>Checkout intelliroot</h3>
 <p>As your system is only "prepared" by means of having pre-requisite software packages installed, the "buildroot" must be downloaded or "checked-out".</p>
-<blockquote>svn co svn://svn.code.sf.net/p/atomproducts/svn/trunk/intelliroot intelliroot
-cd intelliroot</blockquote>
+<blockquote>git https://github.com/AtlantsEmbedded/IntelliPi.git intelli_git
+cd intelli_git/intelliroot</blockquote>
 
-<p>The buildroot is downloaded, but the default package and software configurations to be used by the build process need to be checked out and specified.</p>
+<p>The buildroot is downloaded, but the default package and software configurations to be used by the build process need to be specified.</p>
 
-<blockquote>svn co svn://svn.code.sf.net/p/atomproducts/svn/trunk/configs configs
-cp configs/Dev-barebones .config</blockquote>
+<blockquote>cp configs/Dev-fullenv .config</blockquote>
 
 <p>Assuming that the system has Internet connectivity OR the packages are already present (i.e. the buildprocess has already been completed), the "OpenWRT feeds" will need to be updated and installed. This is performed through the following two commands:</p>
 
