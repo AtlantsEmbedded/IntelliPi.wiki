@@ -1,4 +1,4 @@
-okay, so you think you may have a legitimate issue or bug - great!  But before yelling that you found a bug, please take into the account the following as part of the procedure to verify that your 'bug' is actually a bug and that it is repeatable.  Just because you found it, doesn't mean that it actually is!
+So, you think you may have a legitimate issue or bug - great!  But before yelling that you found a bug, please take into the account the following as part of the procedure to verify that your 'bug' is actually a bug and that it is repeatable.  Just because you found it, doesn't mean that it actually is!
 
 ## Verification and Documentation
 Before filing a bug through <a href="https://github.com/AtlantsEmbedded/IntelliPi/issues">our issue tracker</a>, please perform the following:
