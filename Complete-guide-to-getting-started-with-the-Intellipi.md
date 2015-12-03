@@ -77,7 +77,7 @@ cd intelli_git/intelliroot</blockquote>
 
 <blockquote>The authenticity of host '192.168.20.100 (192.168.20.100)' can't be established. RSA key fingerprint is 90:0f:90:06:8e:60:d7:53:0d:85:b8:ce:35:2d:51:bd. Are you sure you want to continue connecting (yes/no)? yes Warning: Permanently added '192.168.20.100' (RSA) to the list of known hosts.  </blockquote>
 
-<p><strong>Note:</strong> If you rebuild your image, the ssh key will have changed and you will need to delete it and add the new one.</p>
+<p><strong>Note:</strong> Everytime you rebuild your image, the ssh key changes and you need to delete it and add the new one again. (search for ssh-keygen to find ways of removing a ssh key)</p>
 
 <p>Enter password: <strong>atom</strong></p>
 <blockquote>
