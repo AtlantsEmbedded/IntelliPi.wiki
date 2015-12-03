@@ -13,13 +13,13 @@ Use the command:
 
 ### How do I update my cloned code?
 Use the command:
-`git pull`
+<code>git pull</code>
 
 ### How do I add a file and commit it?
 Use the following commands:
-``git add <yourFile>``
-``git commit <yourFile>``
-``git push``
+<code>git add <yourFile>
+git commit <yourFile>
+git push</code>
 
 Then enter your commit details, username, password as directed.
 
