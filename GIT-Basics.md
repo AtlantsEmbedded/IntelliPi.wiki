@@ -17,9 +17,9 @@ Use the command:
 
 ### How do I add a file and commit it?
 Use the following commands:
-<code>git add <yourFile>
-git commit <yourFile>
-git push</code>
+<code>git add <yourFile></code>
+<code>git commit <yourFile></code>
+<code>git push</code>
 
 Then enter your commit details, username, password as directed.
 
