@@ -9,23 +9,15 @@ Now that you know what a feed is, feeds work like an index which can be updated 
 Which contains definitions such as:
 
 `src-git packages https://github.com/openwrt/packages.git;for-14.07`
-`#src-git luci https://github.com/openwrt/luci.git;luci-0.12`
-`#src-git routing https://github.com/openwrt-routing/packages.git;for-14.07`
-`#src-git telephony https://github.com/openwrt/telephony.git;for-14.07`
 `src-git management https://github.com/openwrt-management/packages.git;for-14.07`
 `src-git oldpackages http://git.openwrt.org/14.07/packages.git`
-`#src-svn xwrt http://x-wrt.googlecode.com/svn/trunk/package`
-`#src-svn phone svn://svn.openwrt.org/openwrt/feeds/phone`
-`#src-svn efl svn://svn.openwrt.org/openwrt/feeds/efl`
-`#src-svn xorg svn://svn.openwrt.org/openwrt/feeds/xorg`
-`#src-svn desktop svn://svn.openwrt.org/openwrt/feeds/desktop`
-`#src-svn xfce svn://svn.openwrt.org/openwrt/feeds/xfce`
-`#src-svn lxde svn://svn.openwrt.org/openwrt/feeds/lxde`
-`#src-link custom /usr/src/openwrt/custom-feed`
 `src-git nonatlants https://github.com/AtlantsEmbedded/feed-nonatlants.git`
 `src-git atlants https://github.com/AtlantsEmbedded/feed-atlants.git`
 
+These feeds once updated and installed through the following commands, let the menuconfig utility know which software/features are able to be built and installed into your IntelliPi image.
 
+`./scripts/feeds update -a`
+`./scripts/feeds install -a`
 
 ## Extended documentation
 For more information about feeds and the functionality OpenWRT provides around this, <a href="https://wiki.openwrt.org/doc/devel/feeds">please checkout their official documentation.</a>
