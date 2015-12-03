@@ -136,8 +136,8 @@ Create a directory for feeds and add Makefile for openwrt:
 
 Create Makefile for openwrt inside Package_name directory
 
-include $(TOPDIR)/rules.mk
-	
+	include $(TOPDIR)/rules.mk
+		
 	#including the package name, version, release
 	PKG_NAME:= Package_name
 	PKG_VERSION:=2014-26-14
@@ -149,11 +149,11 @@ include $(TOPDIR)/rules.mk
 	
 	#defining the package
 	define Package/ Package_name
-		SECTION:=utils
-		CATEGORY:=Atom-GPL
+		SECTION:=Utilities
+		CATEGORY:=Atlants-GPL
 		TITLE:= Package_name
 		SUBMENU:=Utilities
-		DEPENDS:=wiringPi
+		DEPENDS:=+wiringPi
 	endef
 	
 	#Adding a description about the package
