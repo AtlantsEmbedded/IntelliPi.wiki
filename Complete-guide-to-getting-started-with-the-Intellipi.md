@@ -39,7 +39,7 @@ cd intelli_git/intelliroot</blockquote>
 <p>OpenWRT which is the platform that Intellipi is built upon uses a generic, centralized menu for most items such as selecting packages etc... It is NCURSES and can accessed by running the command:</p>
 <blockquote>make menuconfig</blockquote>
 
-<p>Alternatively, the Linux kernel can be modified in a traditional way (this will look familiar to advanced Linux users)</p>
+<p>Alternatively, the Linux kernel can be modified in a traditional way (this will look familiar to advanced Linux users, but is not a required step for the IntelliPi)</p>
 <blockquote>make kernel_menuconfig</blockquote>
 
 <p>To build the image using the configuration you have specified (if following this doc - Dev-barebones) then all that remains is to run the below command.</p>
