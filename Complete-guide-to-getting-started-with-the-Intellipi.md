@@ -26,7 +26,7 @@ cd intelli_git/intelliroot</blockquote>
 
 <p>The buildroot is downloaded, but the default package and software configurations to be used by the build process need to be specified.</p>
 
-<blockquote>cp configs/Dev-fullenv .config</blockquote>
+<blockquote>cp ../configs/Dev-fullenv .config</blockquote>
 
 <p>Assuming that the system has Internet connectivity OR the packages are already present (i.e. the buildprocess has already been completed), the "OpenWRT feeds" will need to be updated and installed. This is performed through the following two commands:</p>
 
