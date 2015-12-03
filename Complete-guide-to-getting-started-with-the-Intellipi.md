@@ -77,7 +77,7 @@ cd intelli_git/intelliroot</blockquote>
 
 <blockquote>The authenticity of host '192.168.20.100 (192.168.20.100)' can't be established. RSA key fingerprint is 90:0f:90:06:8e:60:d7:53:0d:85:b8:ce:35:2d:51:bd. Are you sure you want to continue connecting (yes/no)? yes Warning: Permanently added '192.168.20.100' (RSA) to the list of known hosts.  </blockquote>
 
-<p>Note: If you rebuild your image, the ssh key will have changed and you will need to delete it and add the new one.</p>
+<p><strong>Note:</strong> If you rebuild your image, the ssh key will have changed and you will need to delete it and add the new one.</p>
 
 <p>Enter password: <strong>atom</strong></p>
 <blockquote>
@@ -86,8 +86,8 @@ BusyBox v1.22.1 (2015-04-26 10:03:57 PDT) built-in shell (ash)
 Enter 'help' for a list of built-in commands. ATOM EMBEDDED - Intellipi "Enabling Neural Freedom" Distributed under GPLv2, MIT or inherited license(s) ----------------------------------------------------- 
 root@OpenWrt:~#</blockquote>
 
-<p><strong>Note:</strong> For my personnal use, I have created a script that execute all the steps required to establish the connectivity.</p>
+<p><strong>Note:</strong> To summarize and for my personnal use, I created a script that execute all the steps required to establish the connectivity with the IntelliPi. You will need to adapt it to your own system.</p>
 
-<blockquote>sudo ifconfig eth0 192.168.20.20/24
-ssh-keygen -f "/home/frederic/.ssh/known_hosts"
+<blockquote>sudo ifconfig eth0 192.168.20.20/24<br />
+ssh-keygen -f "/home/frederic/.ssh/known_hosts"<br />
 ssh -l root 192.168.20.100</blockquote>
