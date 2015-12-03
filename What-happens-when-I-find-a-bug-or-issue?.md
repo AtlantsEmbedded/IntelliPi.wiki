@@ -14,8 +14,11 @@ If all of the above are sufficiently satisfied and you have no doubt that this i
 To file the bug, please use this format:
 
 > Problem: accompanied by a simple sentence or two describing your issue
+
 > What occurred: accompanied by error messages etc... if possible
+
 > Reproducible steps: the EXACT steps to duplicate your issue including offending code
+
 > Your system configuration: What is your OS? 32bit/64bit? and/or relevant details
 
 **If you are using an unsupported package, or custom home-brewed code - please troubleshoot first and update us if it is important to the IntelliPi project; our time and resources are limited as an organization.**
