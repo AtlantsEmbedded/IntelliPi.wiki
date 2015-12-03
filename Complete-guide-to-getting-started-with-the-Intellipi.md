@@ -4,7 +4,7 @@
 <ul>
 <li>RaspberryPi B+/A+</li>
 <li>Micro-SDcard (4GB is cheap and readily available)</li>
-<li>Adafruit i2c 16x2 RGB LCP Pi Plate (with display and 5 buttons on plate)</li>
+<li>Adafruit i2c 16x2 RGB LCP Pi Plate (with display and 5 buttons on plate, optional)</li>
 <li>USB 2.0 Bluetooth dongle (specifically CSR)</li>
 <li>MUSE EEG</li>
 <li>Piezo buzzer and two wires <@diagram to come></li>
@@ -70,10 +70,14 @@ cd intelli_git/intelliroot</blockquote>
 
 <blockquote>sudo ifconfig YOUR_INTERFACE 192.168.20.10/24 ssh -l root 192.168.20.100</blockquote>
 
+<p><strong>Note:</strong> if your are using the one ethernet port on your compute, YOUR_INTERFACE would be eth0.</p>
+
 <p>Using the above ssh command and you are able to connect! Then you will be prompted to access an SSH key (used for cryptographic or secure communications - same concept as the lock icon in your web-browser) and the default password is "atom".  Now you should be greated by a prompt that looks like this (although you may get an error message to remove the key as SSH may believe that it belongs to another device):</p>
 <blockquote># ssh -l root 192.168.20.100 </blockquote>
 
 <blockquote>The authenticity of host '192.168.20.100 (192.168.20.100)' can't be established. RSA key fingerprint is 90:0f:90:06:8e:60:d7:53:0d:85:b8:ce:35:2d:51:bd. Are you sure you want to continue connecting (yes/no)? yes Warning: Permanently added '192.168.20.100' (RSA) to the list of known hosts.  </blockquote>
+
+<p>Note: If you rebuild your image, the ssh key will have changed and you will need to delete it and add the new one.</p>
 
 <p>Enter password: <strong>atom</strong></p>
 <blockquote>
@@ -81,3 +85,9 @@ root@192.168.20.100's password:
 BusyBox v1.22.1 (2015-04-26 10:03:57 PDT) built-in shell (ash) 
 Enter 'help' for a list of built-in commands. ATOM EMBEDDED - Intellipi "Enabling Neural Freedom" Distributed under GPLv2, MIT or inherited license(s) ----------------------------------------------------- 
 root@OpenWrt:~#</blockquote>
+
+<p><strong>Note:</strong> For my personnal use, I have created a script that execute all the steps required to establish the connectivity.</p>
+
+<blockquote>sudo ifconfig eth0 192.168.20.20/24
+ssh-keygen -f "/home/frederic/.ssh/known_hosts"
+ssh -l root 192.168.20.100</blockquote>
