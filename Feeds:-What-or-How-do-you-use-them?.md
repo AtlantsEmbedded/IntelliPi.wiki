@@ -8,16 +8,16 @@ Now that you know what a feed is, feeds work like an index which can be updated 
 
 Which contains definitions such as:
 
-`src-git packages https://github.com/openwrt/packages.git;for-14.07`
-`src-git management https://github.com/openwrt-management/packages.git;for-14.07`
-`src-git oldpackages http://git.openwrt.org/14.07/packages.git`
-`src-git nonatlants https://github.com/AtlantsEmbedded/feed-nonatlants.git`
-`src-git atlants https://github.com/AtlantsEmbedded/feed-atlants.git`
+> src-git packages https://github.com/openwrt/packages.git;for-14.07
+> src-git management https://github.com/openwrt-management/packages.git;for-14.07
+> src-git oldpackages http://git.openwrt.org/14.07/packages.git
+> src-git nonatlants https://github.com/AtlantsEmbedded/feed-nonatlants.git
+> src-git atlants https://github.com/AtlantsEmbedded/feed-atlants.git
 
 These feeds once updated and installed through the following commands, let the menuconfig utility know which software/features are able to be built and installed into your IntelliPi image.
 
-`./scripts/feeds update -a`
-`./scripts/feeds install -a`
+> ./scripts/feeds update -a
+> ./scripts/feeds install -a
 
 ## Extended documentation
 For more information about feeds and the functionality OpenWRT provides around this, <a href="https://wiki.openwrt.org/doc/devel/feeds">please checkout their official documentation.</a>
