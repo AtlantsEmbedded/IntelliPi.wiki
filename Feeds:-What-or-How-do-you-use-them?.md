@@ -20,22 +20,17 @@ These feeds once updated and installed through the following commands, let the m
 
 ## How do I add my own local feed?
 
-Creating a custom local feed
-
-
-Step 1: Creating Source code and Makefiles
+Creating a custom local feed doesn't necessarily need to include of the following files, but for example completeness, we have included some source code and Makefiles.
 
 Create a directory for source code
 
-mkdir src
+> mkdir src
 
 Create a directory for package inside src directory, add main file and Makefile.
 
-mkdir Package_name
+> mkdir Package_name
 
-Add main.c and Makefile inside the package directory.
-
-Example for MakeFile:
+Add a main.c and Makefile (contents following) inside the package directory.
 
 	MAKEFILE      = Makefile
 	
