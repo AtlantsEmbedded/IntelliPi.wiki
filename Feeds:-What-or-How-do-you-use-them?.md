@@ -131,58 +131,56 @@ Example for MakeFile:
 	FORCE:
 	
 
-Create a directory for feeds and add Makefile for openwrt 
+Create a directory for feeds and add Makefile for openwrt:
 
-Example:
+> mkdir feeds
 
-mkdir feeds
-mkdir feeds/customfeed
-mkdir feeds/customfeed/Package_name
+> mkdir feeds/customfeed
+
+> mkdir feeds/customfeed/Package_name
 
 Create Makefile for openwrt inside Package_name directory
 
-Example:
-
 include $(TOPDIR)/rules.mk
+	
+	#including the package name, version, release
+	PKG_NAME:= Package_name
+	PKG_VERSION:=2014-26-14
+	PKG_RELEASE:=1
+	PKG_SOURCE_SUBDIR:=$(PKG_NAME)
+	
+	PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)
+	include $(INCLUDE_DIR)/package.mk
+	
+	#defining the package
+	define Package/ Package_name
+		SECTION:=utils
+		CATEGORY:=Atom-GPL
+		TITLE:= Package_name
+		SUBMENU:=Utilities
+		DEPENDS:=wiringPi
+	endef
+	
+	#Adding a description about the package
+	define Package/ Package_name /description
+		This is my first package
+	endef
+	
+	#copying symbolic link into (PKG_BUILD_DIR)
+	# copying the link of the package to the package build directory
+	define Build/Prepare
+		cp -R /home/user/src/ Package_name /* $(PKG_BUILD_DIR)
+	endef
+	
+	define Package/ Package_name /install
+		$(INSTALL_DIR) $(1)/usr
+		$(INSTALL_DIR) $(1)/usr/bin
+		$(INSTALL_BIN) $(PKG_BUILD_DIR)/ <binary name here> $(1)/usr/bin
+	endef
+	
+	$(eval $(call BuildPackage, Package_name)
 
-#including the package name, version, release
-PKG_NAME:= Package_name
-PKG_VERSION:=2014-26-14
-PKG_RELEASE:=1
-PKG_SOURCE_SUBDIR:=$(PKG_NAME)
-
-PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)
-include $(INCLUDE_DIR)/package.mk
-
-#defining the package
-define Package/ Package_name
-	SECTION:=utils
-	CATEGORY:=Atom-GPL
-	TITLE:= Package_name
-	SUBMENU:=Utilities
-	DEPENDS:=wiringPi
-endef
-
-#Adding a description about the package
-define Package/ Package_name /description
-	This is my first package
-endef
-
-#copying symbolic link into (PKG_BUILD_DIR)
-# copying the link of the package to the package build directory
-define Build/Prepare
-	cp -R /home/user/src/ Package_name /* $(PKG_BUILD_DIR)
-endef
-
-define Package/ Package_name /install
-	$(INSTALL_DIR) $(1)/usr
-	$(INSTALL_DIR) $(1)/usr/bin
-	$(INSTALL_BIN) $(PKG_BUILD_DIR)/ <binary name here> $(1)/usr/bin
-endef
-
-$(eval $(call BuildPackage, Package_name)
-
-Step 2: Adding the local custom feeds to existing one
+### Adding the local custom feeds to existing one
 
 Open intelliroot directory and edit intelliroot/feeds.conf.default
 
