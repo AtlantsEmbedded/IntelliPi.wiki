@@ -43,3 +43,4 @@ If you want a heavy handed approach, you can do the following:
 `git revert <commit>`
 
 **Avoid git reset as you can cause alot of disruption**
+For more information about resetting and reverting, <a href="https://www.atlassian.com/git/tutorials/undoing-changes/git-checkout">go to here</a>
