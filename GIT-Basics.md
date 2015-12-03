@@ -18,15 +18,20 @@ Use the command:
 ### How do I add a file and commit it?
 Use the following commands:
 <code>git add <yourFile></code>
+
 <code>git commit <yourFile></code>
+
 <code>git push</code>
 
 Then enter your commit details, username, password as directed.
 
 ### How do I delete a file and commit the change?
 Use the following commands:
+
 `git rm <yourFile>`
+
 `git commit`
+
 `git push`
 
 
