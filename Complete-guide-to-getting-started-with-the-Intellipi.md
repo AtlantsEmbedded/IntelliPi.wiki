@@ -70,7 +70,7 @@ cd intelli_git/intelliroot</blockquote>
 
 <blockquote>sudo ifconfig YOUR_INTERFACE 192.168.20.10/24 ssh -l root 192.168.20.100</blockquote>
 
-<p><strong>Note:</strong> if your are using the one ethernet port on your compute, YOUR_INTERFACE would be eth0.</p>
+<p><strong>Note:</strong> if your are using that one ethernet port on your computer, YOUR_INTERFACE should be eth0.</p>
 
 <p>Using the above ssh command and you are able to connect! Then you will be prompted to access an SSH key (used for cryptographic or secure communications - same concept as the lock icon in your web-browser) and the default password is "atom".  Now you should be greated by a prompt that looks like this (although you may get an error message to remove the key as SSH may believe that it belongs to another device):</p>
 <blockquote># ssh -l root 192.168.20.100 </blockquote>
