@@ -23,3 +23,5 @@ To file the bug, please use this format:
 
 **If you are using an unsupported package, or custom home-brewed code - please troubleshoot first and update us if it is important to the IntelliPi project; our time and resources are limited as an organization.**
 
+If your issue has related information, or you have the 'fix' or a patch, please <a href="https://github.com/AtlantsEmbedded/IntelliPi/wiki/Creating-an-OpenWRT-patch">provide a patch using this format</a>.
+
