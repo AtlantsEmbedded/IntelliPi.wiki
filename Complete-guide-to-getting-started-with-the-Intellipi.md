@@ -88,6 +88,9 @@ root@OpenWrt:~#</blockquote>
 
 <p><strong>Note:</strong> To summarize and for my personnal use, I created a script that execute all the steps required to establish the connectivity with the IntelliPi. You will need to adapt it to your own system.</p>
 
-<blockquote>sudo ifconfig eth0 192.168.20.20/24<br />
+<blockquote>
+#!/bin/bash<br />
+<br />
+sudo ifconfig eth0 192.168.20.20/24<br />
 ssh-keygen -f "/home/frederic/.ssh/known_hosts"<br />
 ssh -l root 192.168.20.100</blockquote>
