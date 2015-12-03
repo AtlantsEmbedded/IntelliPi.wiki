@@ -14,14 +14,14 @@ You don't know which paradigm to use, no problem, it comes with a comprehensive 
 * Support for LowPower's ATX-RASPI board.
 * Number of data processing libraries & machine learning
 
-## Core documentation - What you REALLY need to know:
+## Core doc' - What you REALLY need to know:
 * [Complete guide to getting started with the IntelliPi](https://github.com/AtlantsEmbedded/IntelliPi/wiki/Complete-guide-to-getting-started-with-the-Intellipi)
 * [How is the IntelliPi organized/architected?](https://github.com/AtlantsEmbedded/IntelliPi/wiki/How-is-the-IntelliPi-organized-or-work%3F)
 * [Example - Making your first application](https://github.com/AtlantsEmbedded/IntelliPi/wiki/Example---Making-your-first-application)
 * [What happens when I find a bug or issue?](https://github.com/AtlantsEmbedded/IntelliPi/wiki/What-happens-when-I-find-a-bug-or-issue%3F)
 * [How do I contribute or add new features/functionality?](https://github.com/AtlantsEmbedded/IntelliPi/wiki/How-do-I-contribute-or-add-new-features%3F)
 
-## Misc documentation - Important, but for your convenience:
+## Misc doc' - Important reads:
 * [GIT basics - really simple overview](https://github.com/AtlantsEmbedded/IntelliPi/wiki/GIT-Basics)
 * [Feeds - What or How do I use them?](https://github.com/AtlantsEmbedded/IntelliPi/wiki/Feeds---What-or-How-do-you-use-them%3F)
 * [Creating a patch - useful for vanilla code or bugs](https://github.com/AtlantsEmbedded/IntelliPi/wiki/Creating-an-OpenWRT-patch)
