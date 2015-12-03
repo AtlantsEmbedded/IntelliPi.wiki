@@ -37,4 +37,9 @@ Use the following commands:
 
 `git push`
 
+### How do I revert all of my changes?
+If you want a heavy handed approach, you can do the following:
 
+`git revert <commit>`
+
+**Avoid git reset as you can cause alot of disruption**
