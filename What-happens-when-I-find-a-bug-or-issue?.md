@@ -2,6 +2,7 @@ okay, so you think you may have a legitimate issue or bug - great!  But before y
 
 ## Verification and Documentation
 Before filing a bug through <a href="https://github.com/AtlantsEmbedded/IntelliPi/issues">our issue tracker</a>, please perform the following:
+
 1. Record all of the steps taken from start to finish which caused the bug
 2. Is the bug limited to a single package? If yes, then clean, and build just the package in question using a single core (no -j option in the make command)
 3. Pull a second instance of the IntelliPi repo, update and install all feeds and rebuild - it may be a temporary issue
