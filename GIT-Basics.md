@@ -9,14 +9,17 @@ When learning a new technology, focus not on the how the specific technology per
 
 ### How do I get the initial code?
 Use the command:
+
 `git clone https://<your repo url>.git`
 
 ### How do I update my cloned code?
 Use the command:
+
 <code>git pull</code>
 
 ### How do I add a file and commit it?
 Use the following commands:
+
 <code>git add <yourFile></code>
 
 <code>git commit <yourFile></code>
