@@ -69,8 +69,8 @@ cd intelli_git/intelliroot</blockquote>
 
 <p>By default, the IntelliPi will be at the address, 192.168.20.100/24 by means of a static IP address. To connect to the device, your system will need to be on the same subnet - 192.168.20.x/24 (but x should not be 0, 100 or 255). The IntelliPi does not have Internet or DHCP connectivity configured (easily possible later). To set your IP address to a static one within the 192.168.20.x range, and provided that your system's Ethernet interface is not controlled by the OS's network manger - the following steps address this AND how to gain SSH access.</p>
 
-<blockquote>sudo ifconfig YOUR_INTERFACE 192.168.20.10/24 
-ssh -l root 192.168.20.100</blockquote>
+<blockquote>sudo ifconfig YOUR_INTERFACE 192.168.20.10/24 </blockquote>
+<blockquote>ssh -l root 192.168.20.100</blockquote>
 
 <p><strong>Note:</strong> if your are using that one ethernet port on your computer, YOUR_INTERFACE should be eth0.</p>
 
