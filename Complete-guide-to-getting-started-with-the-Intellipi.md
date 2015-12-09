@@ -51,6 +51,7 @@ cd intelli_git/intelliroot</blockquote>
 
 <p>To write to the sdcard, you should be cautious in your choice - dd has the power to wreck your system if you start flashing to your host system SSD instead. To determine the SDcard, open a terminal, insert the sdcard into the reader (internal or external - the results will be similar, but not exact). The drive in the first example is: sdb and the second is mmcblk0:</p>
 
+<blockquote>dmesg</blockquote>
 <blockquote>[31544.484735] usb-storage 1-1:1.0: USB Mass Storage device detected [31544.484902] scsi host15: usb-storage 1-1:1.0 [31545.485342] scsi 15:0:0:0: Direct-Access USB Mass Storage Device PQ: 0 ANSI: 0 CCS [31545.486251] sd 15:0:0:0: Attached scsi generic sg2 type 0 [31545.486976] sd 15:0:0:0: [sdb] 30392320 512-byte logical blocks: (15.5 GB/14.4 GiB) [31545.487203] sd 15:0:0:0: [sdb] Write Protect is off [31545.487210] sd 15:0:0:0: [sdb] Mode Sense: 03 00 00 00 [31545.487421] sd 15:0:0:0: [sdb] No Caching mode page found [31545.487425] sd 15:0:0:0: [sdb] Assuming drive cache: write through [31545.492084] sdb: sdb1 sdb2 [31545.493341] sd 15:0:0:0: [sdb] Attached SCSI removable disk [31545.711183] EXT4-fs (sdb2): mounted filesystem without journal. Opts: (null)</blockquote>
 
 <p>Alternatively, it could look like this for an sdcard using an internal reader:</p>
@@ -68,7 +69,8 @@ cd intelli_git/intelliroot</blockquote>
 
 <p>By default, the IntelliPi will be at the address, 192.168.20.100/24 by means of a static IP address. To connect to the device, your system will need to be on the same subnet - 192.168.20.x/24 (but x should not be 0, 100 or 255). The IntelliPi does not have Internet or DHCP connectivity configured (easily possible later). To set your IP address to a static one within the 192.168.20.x range, and provided that your system's Ethernet interface is not controlled by the OS's network manger - the following steps address this AND how to gain SSH access.</p>
 
-<blockquote>sudo ifconfig YOUR_INTERFACE 192.168.20.10/24 ssh -l root 192.168.20.100</blockquote>
+<blockquote>sudo ifconfig YOUR_INTERFACE 192.168.20.10/24 
+ssh -l root 192.168.20.100</blockquote>
 
 <p><strong>Note:</strong> if your are using that one ethernet port on your computer, YOUR_INTERFACE should be eth0.</p>
 
