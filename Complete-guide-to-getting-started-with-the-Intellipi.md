@@ -14,7 +14,7 @@
 <p>Assuming you are using recent <strong>Ubuntu-based Linux distribution</strong> (natively is preferred over VM if development will be long-term), the following steps in this section prepare the host system for cross-architecture development - in other words, for cross-compiling.</p>
 
 <blockquote>sudo apt-get update -y;sudo apt-get upgrade -y;
-sudo apt-get install build-essential asciidoc binutils bzip2 gawk gettext git libncurses5-dev libz-dev patch unzip zlib1g-dev lib32gcc1 libc6-dev-i386 subversion flex mercurial automake manpages-posix manpages-posix-dev locate libevent-dev libssl-dev libpcap-dev minicom bluez bluez-tools bluez-utils libbluetooth* libglib2.0-dev subversion;</blockquote>
+sudo apt-get install build-essential asciidoc binutils bzip2 gawk gettext git libncurses5-dev libz-dev patch unzip zlib1g-dev lib32gcc1 libc6-dev-i386 subversion flex mercurial automake manpages-posix manpages-posix-dev locate libevent-dev libssl-dev libpcap-dev minicom bluez bluez-tools bluez-utils libbluetooth* libglib2.0-dev subversion libncurses-dev;</blockquote>
 
 <p>The following are OPTIONAL, but help with many tasks related to development.</p>
 <blockquote>sudo apt-get install ghex meld geany geany-plugins* gdb valgrind;</blockquote>
