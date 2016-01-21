@@ -20,6 +20,7 @@ You don't know which paradigm to use, no problem, it comes with a comprehensive 
 * [Example - Making your first application](https://github.com/AtlantsEmbedded/IntelliPi/wiki/Example---Making-your-first-application)
 * [What happens when I find a bug or issue?](https://github.com/AtlantsEmbedded/IntelliPi/wiki/What-happens-when-I-find-a-bug-or-issue%3F)
 * [How do I contribute or add new features/functionality?](https://github.com/AtlantsEmbedded/IntelliPi/wiki/How-do-I-contribute-or-add-new-features%3F)
+* [How do I Create A Localfeed For Local Development?](https://github.com/AtlantsEmbedded/IntelliPi/wiki/How-To-Make-A-Custom-Localfeed)
 
 ## Misc doc' - Important reads:
 * [GIT basics - really simple overview](https://github.com/AtlantsEmbedded/IntelliPi/wiki/GIT-Basics)
