@@ -5,9 +5,6 @@
 <li>RaspberryPi B+/A+</li>
 <li>Micro-SDcard (4GB is cheap and readily available)</li>
 <li>Adafruit i2c 16x2 RGB LCP Pi Plate (with display and 5 buttons on plate, optional)</li>
-<li>USB 2.0 Bluetooth dongle (specifically CSR)</li>
-<li>MUSE EEG</li>
-<li>Piezo buzzer and two wires <@diagram to come></li>
 </ul>
 
 <h3>Setup system and packages</h3>
