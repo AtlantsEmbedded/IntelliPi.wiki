@@ -24,7 +24,7 @@
 <h2>Hardware configuration</h2>
 <p>Before powering up the Raspberry Pi, make sure to attach the piezo-buzzer to GPIO 1 (wiringPI convention). The correct way to connect it is indicated in the following schematic:</p>
 
-
+![](http://atlantsembedded.com/sites/default/files/piezzo_schematic.png)
 
 <h2>Application configuration</h2>
 <p>You can now power up the Raspberry Pi and SSH to it, by following the instructions in the Getting Started.</p>
