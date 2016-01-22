@@ -31,10 +31,18 @@
 <p>You then need to find the MAC address of your Muse. To do this, power up the Muse and scan using the following command:</p> 
 <blockquote>$hcitool scan</blockquote>
 
-<p>Take note of the MAC address and copy it in the config file - using the vi text editor - of the DATA_interface located:</p>
+<p>Take note of the MAC address and copy it - using the vi text editor - in the config file of the DATA_interface located:</p>
 <blockquote>/intelli/data/config/data_config.xml</blockquote>
-<p>Copy within the <remote_addr> xml tags</p>
+<p>Copy within the <strong>remote_addr</strong> xml tags</p>
 
 <p>Take note of the MAC address and copy it in the config file of the DATA_interface located:</p>
 <blockquote>/intelli/data/config/data_config.xml</blockquote>
+
 <h2>Launching the application</h2>
+<p>You can start braintone by calling the script this way:</p>
+<blockquote>$./intelli/launch_braintone.sh start</blockquote>
+
+<p>During execution, you can stop by typing:</p>
+<blockquote>$./intelli/launch_braintone.sh stop</blockquote>
+
+<p>The best way to achieve this is to tap arrow up, backspace 3 times and write the letter "op"</p>
