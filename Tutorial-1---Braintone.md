@@ -29,4 +29,4 @@
 <h2>Launching the application</h2>
 <p>You can now power up the Raspberry Pi and SSH to it, by following the instructions in the Getting Started</p>
 <p>You then need to find the MAC address of your Muse. To do this, power up the Muse and scan using the following command:</p> 
-<p>$hcitool scan</p>
+<blockquote>$hcitool scan</blockquote>
