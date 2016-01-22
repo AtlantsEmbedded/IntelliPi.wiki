@@ -35,9 +35,6 @@
 <blockquote>/intelli/data/config/data_config.xml</blockquote>
 <p>Copy within the <strong>remote_addr</strong> xml tags</p>
 
-<p>Take note of the MAC address and copy it in the config file of the DATA_interface located:</p>
-<blockquote>/intelli/data/config/data_config.xml</blockquote>
-
 <h2>Launching the application</h2>
 <p>You can <strong>start Braintone</strong> by calling the script this way:</p>
 <blockquote>$./intelli/launch_braintone.sh start</blockquote>
