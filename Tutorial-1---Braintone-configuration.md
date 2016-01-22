@@ -8,7 +8,7 @@
 <li>a Piezo buzzer and two wires <@diagram to come></li>
 </ul>
 
-<h2>Image configuration</h2>
+<h2>IntelliPi configuration</h2>
 <p>Come back tomorrow</p>
 
 <h2>Hardware configuration</h2>
