@@ -1,5 +1,5 @@
 
-This file describes the steps to add a package locally to an image.
+This file describes the steps to add a package locally to the image.
 
 Step 1:
 
@@ -9,7 +9,7 @@ Add an entry in feeds.conf.default file located inside intelliroot directory.
 Example:
 src-link local /home/user/IntelliPi/local
 
-The path for the location of customfeed is given. 
+The path for the location of customfeed is added. 
 
 
 Step 2:
@@ -18,7 +18,7 @@ Edit the OpenWRT Makefile inorder to give the path for source code and Makefile 
  
 
 In the following example, source code and the Makefile corresponding to the source code resides in myBeeper directory.
-Both are copied in to the build directory of the package. 
+Both are copied in to the package build directory. 
 
 Example:
 
@@ -35,7 +35,14 @@ Update and install the feeds.
 
 Step 4: 
 Run make menuconfig.
-Package will be visible after adding all the dependend libraries.
+
+Package will be visible after adding all the depended libraries.
 
 In this case, depended library is wiringPi, which can be found under the libs category of the Atlants-GPL section.
 After adding the library, the package myBeeper(in this case) will be visible under the libs category of the Atlants-GPL section.
+
+Following link provides Makefiles and source code template
+
+https://github.com/AtlantsEmbedded/IntelliPi/tree/feature/custom_feed
+
+Happy Coding!!!!!!!!!!!
