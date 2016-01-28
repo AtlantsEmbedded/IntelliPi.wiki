@@ -4,7 +4,7 @@
 <ul>
 <li>completed the Complete Guide to Getting Started.</li>
 <li>a USB 2.0 Bluetooth dongle (specifically CSR)</li>
-<li>a MUSE EEG</li>
+<li>a MUSE eeg headband</li>
 <li>a Piezo buzzer and two wires <@diagram to come></li>
 </ul>
 
