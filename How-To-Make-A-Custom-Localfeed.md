@@ -1,10 +1,3 @@
-#############################################################################
-AtlantsEmbedded:
-Intelligent & Machine Learning Systems
-
-Created by:Alex Joseph
-email: josephvalex@gmail.com
-#############################################################################
 
 This file describes the steps to add a package locally to an image.
 
@@ -37,6 +30,7 @@ Step 3:
 Update and install the feeds.
 
 ./scripts/feeds update -a
+
 ./scripts/feeds install -a
 
 Step 4: 
