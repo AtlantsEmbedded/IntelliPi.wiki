@@ -13,7 +13,7 @@
 <blockquote>sudo apt-get update -y;sudo apt-get upgrade -y;
 sudo apt-get install build-essential asciidoc binutils bzip2 gawk gettext git libncurses5-dev libz-dev patch unzip zlib1g-dev lib32gcc1 libc6-dev-i386 subversion flex mercurial automake manpages-posix manpages-posix-dev locate libevent-dev libssl-dev libpcap-dev minicom bluez bluez-tools libbluetooth* libglib2.0-dev;</blockquote>
 
-<p>While this list is complete, I noticed some package don't get installed when launching this command. Be advised that <strong>you might have to install some of them one at a time.</strong></p>
+<p>While this list is complete, <strong>I noticed some package don't get installed when launching this command</strong>. Be advised that <strong>you might have to install some of them one at a time.</strong></p>
 
 <p>The following are OPTIONAL, but help with many tasks related to development.</p>
 <blockquote>sudo apt-get install ghex meld geany geany-plugins* gdb valgrind;</blockquote>
