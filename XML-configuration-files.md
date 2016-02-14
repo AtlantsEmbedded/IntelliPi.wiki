@@ -9,14 +9,14 @@
 
 <ul>
 <li>
-Field:<strong>&lt;debug&gt;</strong>
-Descr: not used, reserved for code debugging
-Possible values:
-TRUE, enables debugging mode
-FALSE, disables debugging mode
+Field:<strong>&lt;debug&gt;</strong><br>
+Descr: not used, reserved for code debugging<br>
+Possible values:<br>
+TRUE, enables debugging mode<br>
+FALSE, disables debugging mode<br>
 </li>
 
-<li>Field:&lt;device&gt;
+<li>Field:<strong>&lt;device&gt;</strong>
 Descr: defines the hardware that is connected to this interface 
 Possible values:
 MUSE, Interaxon Muse headband
