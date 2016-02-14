@@ -9,19 +9,20 @@
 
 <ul>
 <li>
-Field:&lt;debug&gt;
+Field:<strong>&lt;debug&gt;</strong>
 Descr: not used, reserved for code debugging
 Possible values:
 TRUE, enables debugging mode
 FALSE, disables debugging mode
 </li>
-Field:&lt;device&gt;
+
+<li>Field:&lt;device&gt;
 Descr: defines the hardware that is connected to this interface 
 Possible values:
 MUSE, Interaxon Muse headband
 FAKE_MUSE, a stub for the Interaxon Muse that generates fake data
 OPENBCI, the OpenBCI system, will be supported soon
-
+</li>
 Field:&lt;keep_alive&gt;
 Descr: indicate whether a "keep_alive" message needs to be posted to keep the device alive. (Will be removed eventually and automated device with device selection)
 Possible values:
