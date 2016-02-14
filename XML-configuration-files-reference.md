@@ -1,6 +1,4 @@
 
-<h2>XML configuration file reference</h2>
-
 <p>XML files are used to define software configuration on run-time. The benefit of using these files is that processes behavior can be changed without requiring to be rebuilt. While the system is of great use, the xmls are not stable, yet, as many features remain to be incorporated. Nevertheless, we decided to write down a reference guide to understand what the various fields are used for and list the range of values.</p>
 
 <p>Keep in mind, that the xmls will be revised on a periodic basis as new features get implemented.</p>
