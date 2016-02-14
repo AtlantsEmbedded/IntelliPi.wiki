@@ -16,62 +16,62 @@ TRUE, enables debugging mode<br>
 FALSE, disables debugging mode<br>
 </li>
 
-<li>Field:<strong>&lt;device&gt;</strong>
-Descr: defines the hardware that is connected to this interface 
+<li>Field:<strong>&lt;device&gt;</strong><br>
+Descr: defines the hardware that is connected to this interface <br>
 Possible values:
-MUSE, Interaxon Muse headband
-FAKE_MUSE, a stub for the Interaxon Muse that generates fake data
-OPENBCI, the OpenBCI system, will be supported soon
+MUSE, Interaxon Muse headband<br>
+FAKE_MUSE, a stub for the Interaxon Muse that generates fake data<br>
+OPENBCI, the OpenBCI system, will be supported soon<br>
 </li>
 <li>
-Field:<strong>&lt;keep_alive&gt;</strong>
-Descr: indicate whether a "keep_alive" message needs to be posted to keep the device alive. (Will be removed eventually and automated device with device selection)
-Possible values:
-TRUE, a "keep_alive" is required
-FALSE, a "keep_alive" is not required
+Field:<strong>&lt;keep_alive&gt;</strong><br>
+Descr: indicate whether a "keep_alive" message needs to be posted to keep the device alive. (Will be removed eventually and automated device with device selection)<br>
+Possible values:<br>
+TRUE, a "keep_alive" is required<br>
+FALSE, a "keep_alive" is not required<br>
 </li>
 <li>
-Field:<strong>&lt;nb_data_channels&gt;</strong>
-Descr: Number of data channels on the acquisition system, will be updated soon.
-Possible values:
-4
+Field:<strong>&lt;nb_data_channels&gt;</strong><br>
+Descr: Number of data channels on the acquisition system, will be updated soon.<br>
+Possible values:<br>
+4<br>
 </li>
 <li>
-Field:<strong>&lt;remote_addr&gt;</strong>
-Descr: contains the bluetooth MAC address of the device to be paired
-Format:
-XX:XX:XX:XX:XX:XX, bluetooth MAC address, discover with hcitool scan utils
+Field:<strong>&lt;remote_addr&gt;</strong><br>
+Descr: contains the bluetooth MAC address of the device to be paired<br>
+Format:<br>
+XX:XX:XX:XX:XX:XX, bluetooth MAC address, discover with hcitool scan utils<br>
 </li>
 <li>
-Field:<strong>&lt;output_format&gt;</strong>
-Descr: Defines how the data will be outputed from the data_interface
-Possible values:
-CSV, Column Separated Values, data dumped in a text file
-SHM, shared memory output, buffer to other processes
+Field:<strong>&lt;output_format&gt;</strong><br>
+Descr: Defines how the data will be outputed from the data_interface<br>
+Possible values:<br>
+CSV, Column Separated Values, data dumped in a text file<br>
+SHM, shared memory output, buffer to other processes<br>
 </li>
 <li>
-Field:<strong>&lt;shm_key&gt;</strong>
-Descr: active if SHM selected. The key to link with shared memory
-Format:
-XXXX, 4 digits integer, unique on the system
+Field:<strong>&lt;shm_key&gt;</strong><br>
+Descr: active if SHM selected. The key to link with shared memory<br>
+Format:<br>
+XXXX, 4 digits integer, unique on the system<br>
 </li>
 <li>
-Field:<strong>&lt;sem_key&gt;</strong>
-Descr: active if SHM selected. The key to link with semaphore array
-Format:
-XXXX, 4 digits integer, unique on the system
+Field:<strong>&lt;sem_key&gt;</strong><br>
+Descr: active if SHM selected. The key to link with semaphore array<br>
+Format:<br>
+XXXX, 4 digits integer, unique on the system<br>
 </li>
 <li>
-Field:<strong>&lt;window_size&gt;</strong>
+Field:<strong>&lt;window_size&gt;</strong><br>
 Descr: Length of the buffer, this amount of sample is taken in, before the reader is notified. Implements the window of acquisition functionnality. This feature hasn't been tested extensively, values given as guidelines
-Possible values:
-55-250 (Muse, 110 recommended)
+Possible values:<br>
+55-250 (Muse, 110 recommended)<br>
 </li>
 <li>
-Field:<strong>&lt;nb_pages&gt;</strong>
-Descr: Depth of the buffer, this will be update eventually to accomodate for overlapping windows.
-Possible values:
-2
+Field:<strong>&lt;nb_pages&gt;</strong><br>
+Descr: Depth of the buffer, this will be update eventually to accomodate for overlapping windows.<br>
+Possible values:<br>
+2<br>
 </li>
 </ul>
 
