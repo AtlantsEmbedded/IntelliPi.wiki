@@ -23,47 +23,56 @@ MUSE, Interaxon Muse headband
 FAKE_MUSE, a stub for the Interaxon Muse that generates fake data
 OPENBCI, the OpenBCI system, will be supported soon
 </li>
-Field:&lt;keep_alive&gt;
+<li>
+Field:<strong>&lt;keep_alive&gt;</strong>
 Descr: indicate whether a "keep_alive" message needs to be posted to keep the device alive. (Will be removed eventually and automated device with device selection)
 Possible values:
 TRUE, a "keep_alive" is required
 FALSE, a "keep_alive" is not required
-
-Field:&lt;nb_data_channels&gt;
+</li>
+<li>
+Field:<strong>&lt;nb_data_channels&gt;</strong>
 Descr: Number of data channels on the acquisition system, will be updated soon.
 Possible values:
 4
-
-Field:&lt;remote_addr&gt;
+</li>
+<li>
+Field:<strong>&lt;remote_addr&gt;</strong>
 Descr: contains the bluetooth MAC address of the device to be paired
 Format:
 XX:XX:XX:XX:XX:XX, bluetooth MAC address, discover with hcitool scan utils
-
-Field:&lt;output_format&gt;
+</li>
+<li>
+Field:<strong>&lt;output_format&gt;</strong>
 Descr: Defines how the data will be outputed from the data_interface
 Possible values:
 CSV, Column Separated Values, data dumped in a text file
 SHM, shared memory output, buffer to other processes
-
-Field:&lt;shm_key&gt;
+</li>
+<li>
+Field:<strong>&lt;shm_key&gt;</strong>
 Descr: active if SHM selected. The key to link with shared memory
 Format:
 XXXX, 4 digits integer, unique on the system
-
-Field:&lt;sem_key&gt;
+</li>
+<li>
+Field:<strong>&lt;sem_key&gt;</strong>
 Descr: active if SHM selected. The key to link with semaphore array
 Format:
 XXXX, 4 digits integer, unique on the system
-
-Field:&lt;window_size&gt;
+</li>
+<li>
+Field:<strong>&lt;window_size&gt;</strong>
 Descr: Length of the buffer, this amount of sample is taken in, before the reader is notified. Implements the window of acquisition functionnality. This feature hasn't been tested extensively, values given as guidelines
 Possible values:
 55-250 (Muse, 110 recommended)
-
-Field:&lt;nb_pages&gt;
+</li>
+<li>
+Field:<strong>&lt;nb_pages&gt;</strong>
 Descr: Depth of the buffer, this will be update eventually to accomodate for overlapping windows.
 Possible values:
 2
+</li>
 </ul>
 
 <h2>Data preprocessing configuration</h2>
