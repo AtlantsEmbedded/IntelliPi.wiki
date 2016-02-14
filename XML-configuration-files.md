@@ -7,7 +7,7 @@ Keep in mind, that the xmls will be revised on a periodic basis as new features 
 
 Data interface configuration
 
-Field:<debug>
+Field:&lt;debug>
 Descr: not used, reserved for code debugging
 Possible values:
 TRUE, enables debugging mode
