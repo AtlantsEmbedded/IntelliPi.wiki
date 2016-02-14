@@ -143,6 +143,7 @@ XXXX, 4 digits integer, unique on the system<br>
 The xml of the braintone is provided as a reference, but each application can define its own fields.
 
 <ul>
+<li>
 Field:<strong>&lt;debug&gt;</strong><br>
 Descr: not used, reserved for code debugging<br>
 Possible values:<br>
