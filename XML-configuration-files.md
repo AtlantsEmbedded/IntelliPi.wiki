@@ -8,6 +8,7 @@
 <h2>Data interface configuration</h2>
 
 <ul>
+<p>
 <li>
 Field:<strong>&lt;debug&gt;</strong><br>
 Descr: not used, reserved for code debugging<br>
@@ -15,7 +16,7 @@ Possible values:<br>
 TRUE, enables debugging mode<br>
 FALSE, disables debugging mode<br>
 </li>
-
+</p>
 <li>Field:<strong>&lt;device&gt;</strong><br>
 Descr: defines the hardware that is connected to this interface <br>
 Possible values:
