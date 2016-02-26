@@ -1,3 +1,5 @@
+(This page is under construction)
+
 
 IntelliPi is pretty cool because it brings EEG signal analysis to the Raspberry Pi, but for development and debugging purpose, building the whole thing is somewhat of a costly overhead. 
 
