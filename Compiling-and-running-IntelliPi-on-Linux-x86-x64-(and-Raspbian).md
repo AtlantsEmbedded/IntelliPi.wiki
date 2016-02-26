@@ -1,5 +1,6 @@
-IntelliPi is pretty cool because it can run on 
+IntelliPi is pretty cool because it can run on the Raspberry Pi, but for development and debugging purpose, building the whole thing is somewhat of a costly overhead. The good news is that the processes of IntelliPi can be compiled and run on your Linux platform, without any problems. You can then quickly develop and test your code as you would do with any Linux program, until you are ready to test in the field with the Raspberry Pi.
 
+I addition, this side way allow for anyone to use the IntelliPi as a desktop application and even to compile and run the IntelliPi on a Raspbian system.
 
 # Installing ezXML
 ezXML provides the XML parsing functionalities required by the IntelliPi. When running on the Pi it is packaged in by the OpenWRT build root. On your linux system however, is it not present. Unfortunately, there is no apt-get install defined for that package, it thus need to be done manually.
