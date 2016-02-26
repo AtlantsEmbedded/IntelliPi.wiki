@@ -87,6 +87,6 @@ You will now need to run these three commands to start the three processes. I li
 >./data_preprocessing config/preprocess_config.xml
 >./braintone config/braintone_app_config.xml
 
-At this point, you should get all the message confirmation that the hardware is found... the training has started and so on.![](http://atlantsembedded.com/sites/default/files/pntellipi_x64.png)
+At this point, you should get all the message confirmation that the hardware is found... the training has started and so on.![](http://atlantsembedded.com/sites/default/files/intellipi_x64.png)
 
 If you meet with any problems, find us on the neurotechx.slack.com, channel IntelliPi
