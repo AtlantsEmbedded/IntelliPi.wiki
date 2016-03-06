@@ -1,5 +1,6 @@
-IntelliPi is a general-purpose EEG-BMI system suited both for hackers and companies interested in implementing a human-computer interfaces taking advantage of biometric signals such as EEG. With this system, no need to worry about signal analysis, you define a paradigm, train with the device and you are ready to go.
-You don't know which paradigm to use, no problem, it comes with a comprehensive protocol and pre-loaded settings that can get any neophyte started in the nick of time.
+IntelliPi is a general-purpose EEG-BMI system suited both for hackers and companies interested in implementing a human-computer interfaces utilizing biometric signals such as EEG. With the IntelliPi, there is no need to worry about signal analysis: you define a paradigm, train with the device and go.
+
+If you don't know which paradigm to use, no problem, it comes with a comprehensive protocol and pre-loaded settings that can get any neophyte or hacker started in the nick of time.
 
 ## System's features include:
 
@@ -26,3 +27,4 @@ You don't know which paradigm to use, no problem, it comes with a comprehensive 
 * [GIT basics - really simple overview](https://github.com/AtlantsEmbedded/IntelliPi/wiki/GIT-Basics)
 * [Feeds - What or How do I use them?](https://github.com/AtlantsEmbedded/IntelliPi/wiki/Feeds---What-or-How-do-you-use-them%3F)
 * [Creating a patch - useful for vanilla code or bugs](https://github.com/AtlantsEmbedded/IntelliPi/wiki/Creating-an-OpenWRT-patch)
+* [Coding Standards](https://github.com/AtlantsEmbedded/IntelliPi/wiki/Coding-Standards)
