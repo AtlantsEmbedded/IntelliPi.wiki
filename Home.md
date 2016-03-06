@@ -16,12 +16,14 @@ If you don't know which paradigm to use, no problem, it comes with a comprehensi
 * Number of data processing libraries & machine learning
 
 ## Core doc' - What you REALLY need to know:
-* [Complete guide to getting started with the IntelliPi](https://github.com/AtlantsEmbedded/IntelliPi/wiki/Complete-guide-to-getting-started-with-the-Intellipi)
 * [How is the IntelliPi organized/architected?](https://github.com/AtlantsEmbedded/IntelliPi/wiki/How-is-the-IntelliPi-organized-or-work%3F)
-* [Tutorial 1 - Braintone](https://github.com/AtlantsEmbedded/IntelliPi/wiki/Tutorial-1-Braintone)
 * [What happens when I find a bug or issue?](https://github.com/AtlantsEmbedded/IntelliPi/wiki/What-happens-when-I-find-a-bug-or-issue%3F)
 * [How do I contribute or add new features/functionality?](https://github.com/AtlantsEmbedded/IntelliPi/wiki/How-do-I-contribute-or-add-new-features%3F)
 * [How do I Create A Localfeed For Local Development?](https://github.com/AtlantsEmbedded/IntelliPi/wiki/How-To-Make-A-Custom-Localfeed)
+
+## Tutorials & Getting Started
+* [Complete guide to getting started with the IntelliPi](https://github.com/AtlantsEmbedded/IntelliPi/wiki/Complete-guide-to-getting-started-with-the-Intellipi)
+* [Tutorial 1 - Braintone](https://github.com/AtlantsEmbedded/IntelliPi/wiki/Tutorial-1-Braintone)
 
 ## Misc doc' - Important reads:
 * [GIT basics - really simple overview](https://github.com/AtlantsEmbedded/IntelliPi/wiki/GIT-Basics)
