@@ -21,7 +21,7 @@ At the moment, you might have to change the ownership of your files and folder. 
 
 Where user is your username.
 
-You are now almost ready to launch braintone. You should identify the MAC address of your Muse and set it in the data_interface config file (explained here). After it's done make sure your Muse is powered on and start Braintone by typing:
+You are now almost ready to launch braintone. [You should identify the MAC address of your Muse and set it in the data_interface config file](https://github.com/AtlantsEmbedded/IntelliPi/wiki/How-to-find-my-Muse-MAC-address-and-set-it-in-IntelliPi). After it's done make sure your Muse is powered on and start Braintone by typing:
 >./launch_braintone_x86.sh start
 
 At this point, you should get a console message confirming that the "hardware is found..." and the application should inform you that the training has started.
@@ -32,4 +32,3 @@ Braintone processes are launched without being attached to the console. To stop 
 Now, as you write this command, it will be cut into pieces by the console output of Braintone, but this doesn't matter. Simply type as if the console output weren't there and the command will be executed properly.
 
 If you get in trouble, you can always start another console and stop Braintone from this one. 
-
