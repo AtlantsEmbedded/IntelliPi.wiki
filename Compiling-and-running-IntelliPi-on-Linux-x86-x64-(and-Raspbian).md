@@ -16,11 +16,6 @@ Run the script to download and build IntelliPi:
 
 Enter your super user password and answer "y" to all questions.
 
-At the moment, you might have to change the ownership of your files and folder. This can be done by typing:
->sudo chown -R user *
-
-Where user is your username.
-
 You are now almost ready to launch braintone. [You should identify the MAC address of your Muse and set it in the data_interface config file](https://github.com/AtlantsEmbedded/IntelliPi/wiki/How-to-find-my-Muse-MAC-address-and-set-it-in-IntelliPi). After it's done make sure your Muse is powered on and start Braintone by typing:
 >./launch_braintone_x86.sh start
 
