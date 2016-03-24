@@ -10,3 +10,5 @@ This command will list all Bluetooth devices within reach:
 
 
 **The Muse is identified by its name**. The number appended to it can also be used to tell Muses apart, as **the same number is printed on the headset, inside the left ear branch**.
+
+The MAC address then needs to be copied in the data_interface [XML config file](https://github.com/AtlantsEmbedded/IntelliPi/wiki/XML-configuration-files-reference) - default name is data_config.xml - in the tag <remote_addr>.
