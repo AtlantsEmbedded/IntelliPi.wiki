@@ -2,7 +2,7 @@
 
 <p>Prior to this tutorial, make sure you have:</p>
 <ul>
-<li>completed the Complete Guide to Getting Started.</li>
+<li>completed the [Complete Guide to Getting Started](https://github.com/AtlantsEmbedded/IntelliPi/wiki/Complete-guide-to-getting-started-with-the-Intellipi).</li>
 <li>a USB 2.0 Bluetooth dongle (specifically CSR)</li>
 <li>a MUSE eeg headband</li>
 <li>a Piezo buzzer and two wires <@diagram to come></li>
