@@ -11,8 +11,8 @@ Open a console and get to the directory where you want to put all your files.
 Then type this command to get the script from git-hub:
 >git clone https://github.com/AtlantsEmbedded/atlants-generic_installer.git
 
-Run the script to download and build IntelliPi:
->sudo ./atlants-generic_installer/scripts/intelliPi_generic_installer.sh 
+Run the script (not as root) to download and build IntelliPi:
+>./atlants-generic_installer/scripts/intelliPi_generic_installer.sh 
 
 Enter your super user password and answer "y" to all questions.
 
