@@ -18,15 +18,13 @@ Enter your super user password and answer "y" to all questions.
 
 At the moment, you might have to change the ownership of your files and folder. This can be done by typing:
 >sudo chown -R user *
+
 Where user is your username.
 
 You are now almost ready to launch braintone. You should identify the MAC address of your Muse and set it in the data_interface config file (explained here). After it's done make sure your Muse is powered on and start Braintone by typing:
 >./launch_braintone_x86.sh start
 
-Here's what you should be seeing:
-![](http://atlantsembedded.com/sites/default/files/intellipi_x64.png)
-
-At this point, you should get a the message confirmation that the "hardware is found..." by the data interface and the application should inform you that the training has started.
+At this point, you should get a console message confirming that the "hardware is found..." and the application should inform you that the training has started.
 
 Braintone processes are launched without being attached to the console. To stop them, type:
 >./launch_braintone_x86.sh stop
