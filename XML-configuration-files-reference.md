@@ -215,7 +215,7 @@ Possible values:<br>
 </li>
 <li>
 <p>
-Content of the feature vector, each field is TRUE or FALSE, whether it needs to be included in the feature <br>buffer:<br>
+Content of the feature vector, each field is TRUE or FALSE, whether it needs to be included in the feature buffer:<br>
 <strong>&lt;timeseries&gt;</strong>, TRUE to include the raw data<br>
 <strong>&lt;fft&gt;</strong>, TRUE to compute and include the fast fourier transform terms <br>
 <strong>&lt;power_alpha&gt;</strong>, TRUE to compute and include the absolute power in the alpha band <br>
