@@ -12,7 +12,7 @@ Function names should be readable as follows:
 > int data_interface_preprocessing(struct_t input_t) {
 > 
 >   return (0);
-> }
+>  }
 
 ## Documentation standards:
 
