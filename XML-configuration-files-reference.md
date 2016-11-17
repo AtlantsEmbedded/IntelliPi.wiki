@@ -39,7 +39,8 @@ FALSE, a "keep_alive" is not required<br>
 Field: <strong>&lt;nb_data_channels&gt;</strong><br>
 Descr: Number of data channels on the acquisition system, will be updated soon.<br>
 Possible values:<br>
-4<br>
+4, if using the Muse<br>
+8, if using the OpenBCI<br>
 </p>
 </li>
 <li>
