@@ -19,7 +19,7 @@ FALSE, disables debugging mode<br>
 <p>
 Field: <strong>&lt;device&gt;</strong><br>
 Descr: defines the hardware that is connected to this interface <br>
-Possible values:
+Possible values:<br>
 MUSE, Interaxon Muse headband<br>
 FAKE_MUSE, a stub for the Interaxon Muse that generates fake data<br>
 OPENBCI, the OpenBCI system, will be supported soon<br>
